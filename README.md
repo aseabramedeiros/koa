@@ -62,7 +62,7 @@ Symbolic assessments explicitly distinguish four epistemic states: satisfied (S)
 KOA is designed for decision support in domains where complex decision semantics must be connected to heterogeneous evidence.
 
 - **Risk assessment:** cybersecurity criticality assessment of IT service contracts, the primary empirical case study of the doctoral research.
-- **Recommendation systems:** related research on ontology-grounded commercial decision support, including personalized offers and product bundles.
+- **Recommendation systems:** ontology-grounded commercial decision support, including personalized offers, product bundles, and discount prioritization. See the [ISWC 2026 research artifacts](https://github.com/aseabramedeiros/iswc2026).
 - **Academic research and evaluation:** an application under development involving knowledge exploration over scientific publications, courses, researchers, and related academic information.
 
 Related work on ontology-driven semantic ETL has also explored knowledge construction from health-domain documents. This is distinct from clinical decision support and does not constitute clinical validation of KOA.
@@ -106,6 +106,7 @@ The project will prioritize reproducible examples and artifacts that can be publ
 
 - Antony Seabra de Medeiros. *Constructing and Exploring Knowledge for Decision Support*. Ph.D. thesis, PUC-Rio, 2026.
 - [Thesis repository](https://github.com/aseabramedeiros/thesis_repository) — experimental artifacts associated with the doctoral thesis.
+- **Ontology Unpacking and Semantic Bridging for Enterprise Decision-Making** — ISWC 2026. [Paper and research artifacts](https://github.com/aseabramedeiros/iswc2026).
 - [Google Scholar](https://scholar.google.com/citations?user=F64sCpcAAAAJ) — related publications.
 
 ## Citation
@@ -113,7 +114,3 @@ The project will prioritize reproducible examples and artifacts that can be publ
 If you use the methodology in academic work, please cite the doctoral thesis:
 
 > Medeiros, Antony Seabra de. (2026). *Constructing and Exploring Knowledge for Decision Support*. Ph.D. thesis, Pontifical Catholic University of Rio de Janeiro (PUC-Rio), Brazil.
-
-## Contact
-
-**Antony Seabra de Medeiros** — [GitHub profile](https://github.com/aseabramedeiros) · [ORCID](https://orcid.org/0009-0007-9459-8216)
