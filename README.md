@@ -61,7 +61,7 @@ Symbolic assessments explicitly distinguish four epistemic states: satisfied (S)
 
 KOA is designed for decision support in domains where complex decision semantics must be connected to heterogeneous evidence.
 
-- **Risk assessment:** cybersecurity criticality assessment of IT service contracts, the primary empirical case study of the doctoral research.
+- **Risk assessment:** cybersecurity criticality assessment of IT service contracts, the primary empirical case study of the doctoral research. See the [ESWC 2027 research artifacts](https://github.com/aseabramedeiros/eswc2027).
 - **Recommendation systems:** ontology-grounded commercial decision support, including personalized offers, product bundles, and discount prioritization. See the [ISWC 2026 research artifacts](https://github.com/aseabramedeiros/iswc2026).
 - **Academic research and evaluation:** an application under development involving knowledge exploration over scientific publications, courses, researchers, and related academic information.
 
@@ -107,7 +107,6 @@ The project will prioritize reproducible examples and artifacts that can be publ
 - Antony Seabra de Medeiros. *Constructing and Exploring Knowledge for Decision Support*. Ph.D. thesis, PUC-Rio, 2026.
 - [Thesis repository](https://github.com/aseabramedeiros/thesis_repository) — experimental artifacts associated with the doctoral thesis.
 - **Ontology Unpacking and Semantic Bridging for Enterprise Decision-Making** — ISWC 2026. [Paper and research artifacts](https://github.com/aseabramedeiros/iswc2026).
-- [Google Scholar](https://scholar.google.com/citations?user=F64sCpcAAAAJ) — related publications.
 
 ## Citation
 
