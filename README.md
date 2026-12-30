@@ -4,6 +4,8 @@ A research methodology for modeling complex decision domains, constructing ontol
 
 KOA originates from the doctoral research of Antony Seabra de Medeiros at PUC-Rio, presented in the thesis *Constructing and Exploring Knowledge for Decision Support* (2026).
 
+**[Read the full doctoral thesis (PDF)](docs/Constructing_and_Exploring_Knowledge_for_Decision_Support.pdf)**
+
 ## Overview
 
 In complex decision domains, the central challenge is not simply accessing information. It is making the semantics of a decision explicit — its concepts, criteria, relationships, axioms, constraints, and evaluation conditions — and connecting those semantics to evidence distributed across heterogeneous information sources.
@@ -88,12 +90,12 @@ These results characterize the applicability, scale, reuse, and traceability of 
 
 ## Repository Organization
 
-This repository is being consolidated as the central research and implementation reference for KOA. The initial release contains the methodology and architecture documentation; additional artifacts will be incorporated progressively.
+This repository is being consolidated as the central research and implementation reference for KOA. The repository contains the full doctoral thesis and the methodology and architecture documentation; additional research artifacts will be incorporated progressively.
 
 | Directory | Intended contents |
 |---|---|
 | `assets/` | Methodology and architecture figures |
-| `docs/` | Technical and methodological documentation |
+| `docs/` | Full doctoral thesis and technical and methodological documentation |
 | `ontology/` | Ontological resources and mappings |
 | `src/` | Knowledge construction and exploration components |
 | `examples/` | Self-contained examples and sample knowledge models |
@@ -104,7 +106,7 @@ The project will prioritize reproducible examples and artifacts that can be publ
 
 ## Publications and Research Artifacts
 
-- Antony Seabra de Medeiros. *Constructing and Exploring Knowledge for Decision Support*. Ph.D. thesis, PUC-Rio, 2026.
+- Antony Seabra de Medeiros. [*Constructing and Exploring Knowledge for Decision Support*](docs/Constructing_and_Exploring_Knowledge_for_Decision_Support.pdf). Ph.D. thesis, PUC-Rio, 2026. The full thesis presents the theoretical and methodological foundations of KOA, including knowledge construction, executable semantic bridging, neuro-symbolic exploration, and its doctoral evaluation.
 - [Thesis repository](https://github.com/aseabramedeiros/thesis_repository) — experimental artifacts associated with the doctoral thesis.
 - **Ontology Unpacking and Semantic Bridging for Enterprise Decision-Making** — ISWC 2026. [Paper and research artifacts](https://github.com/aseabramedeiros/iswc2026).
 
